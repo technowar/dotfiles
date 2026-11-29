@@ -27,7 +27,8 @@ Run stow
 
 - [mise](https://mise.jdx.dev)
   - go
-  - nodejs
+  - helm
+  - kubectl
   - neovim
     - Mason
       // TODO: Use mason-tool-installer.nvim
@@ -38,8 +39,12 @@ Run stow
       - stylua
       - trim_newlines
       - trim_whitespace
+  - nodejs
+  - python
   - rclone
+  - restic
   - ripgrep
+  - ruby
   - tmux
 - [gnu stow](https://www.gnu.org/software/stow)
 - [tpm](https://github.com/tmux-plugins/tpm)

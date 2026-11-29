@@ -2,7 +2,11 @@
 ._.DS_Store
 .DS_Store
 .com.apple.timemachine.supported
+.fseventsd
 .localized
 .metadata
+.Spotlight-V100
+.TemporaryItems
+.Trashes
 Thumbs.db
 *.xmp
