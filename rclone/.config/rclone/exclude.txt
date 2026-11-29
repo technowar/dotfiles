@@ -9,4 +9,3 @@
 .TemporaryItems
 .Trashes
 Thumbs.db
-*.xmp
