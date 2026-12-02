@@ -6,5 +6,10 @@ fi
 # z
 . ~/.bin/z/z.sh
 
-# Rclone exclude file
+# rclone exclude file
 export RCLONE_EXCLUDE_FROM="$HOME/.config/rclone/exclude.txt"
+
+# claude-code
+export ANTHROPIC_BASE_URL=http://<HOST>:<PORT>
+export ANTHROPIC_AUTH_TOKEN=anything
+export ANTHROPIC_MODEL=your-model-name

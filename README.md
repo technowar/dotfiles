@@ -26,6 +26,7 @@ Run stow
 #### Tools installed
 
 - [mise](https://mise.jdx.dev)
+  - claude-code
   - go
   - helm
   - kubectl
