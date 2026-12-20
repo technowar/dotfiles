@@ -9,28 +9,14 @@ require("config.options")
 require("config.autocmd")
 
 -- Load Lua plugins
+-- Plugin configs are loaded by their specs in lua/plugins/
 -- Load lazy
 require("config.lazy")
-
--- Load cmp
-require("config.cmp")
-
--- Load conform
-require("config.conform")
-
--- Load copilot
-require("config.copilot")
 
 -- Load lsp
 require("config.lsp-config")
 require("config.mason")
 require("config.mason-lsp")
-
--- Load lualine
-require("config.lualine")
-
--- Load treesitter
-require("config.treesitter")
 
 -- Load Lua plugin keymaps
 require("config.plugin-keymap")

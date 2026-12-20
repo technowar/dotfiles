@@ -5,7 +5,12 @@ return {
 		require("copilot_cmp").setup()
 	end,
 	dependencies = {
-		"zbirenbaum/copilot.lua",
-		cmd = "Copilot",
+		{
+			"zbirenbaum/copilot.lua",
+			cmd = "Copilot",
+			config = function()
+				require("config.copilot")
+			end,
+		},
 	},
 }

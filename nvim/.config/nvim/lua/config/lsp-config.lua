@@ -43,10 +43,4 @@ vim.lsp.config("yamlls", {
 	},
 })
 
-vim.lsp.enable({
-	"emmet_language_server",
-	"gopls",
-	"lua_ls",
-	"ts_ls",
-	"yamlls",
-})
+vim.lsp.enable(require("config.lsp-servers"))

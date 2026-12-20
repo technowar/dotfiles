@@ -3,4 +3,7 @@ return {
 	branch = "main",
 	lazy = false,
 	build = ":TSUpdate",
+	config = function()
+		require("config.treesitter")
+	end,
 }
